@@ -1,0 +1,2 @@
+# MT5362_SDR
+Old Funai LH7-M32BB with MT5362 and DTOS40AML201A converted to SDR.
